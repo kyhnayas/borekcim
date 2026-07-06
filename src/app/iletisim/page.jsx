@@ -17,9 +17,9 @@ export default function IletisimPage() {
   }
 
   const hours = [
-    { gun: 'Pazartesi – Cuma', saat: '07:30 – 20:00', highlight: false },
-    { gun: 'Cumartesi', saat: '07:30 – 21:00', highlight: true },
-    { gun: 'Pazar', saat: '08:00 – 18:00', highlight: false },
+    { gun: 'Pazartesi – Cuma', saat: '06:30 – 16:00', highlight: false },
+    { gun: 'Cumartesi', saat: '06:30 – 16:00', highlight: true },
+    { gun: 'Pazar', saat: '08:00 – 16:00', highlight: false },
   ];
 
   return (

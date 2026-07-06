@@ -49,7 +49,7 @@ export default function HomePage() {
   ];
 
   const stats = [
-    { number: '07:30', label: 'Her gün taze çıkış' },
+    { number: '06:30', label: 'Her gün taze çıkış' },
     { number: '20+', label: 'Yıllık esnaflık' },
     { number: '6+', label: 'Özel tarif' },
     { number: '❤️', label: 'Bildiğin lezzet' },
@@ -83,7 +83,7 @@ export default function HomePage() {
 
           <h1 className={`${styles.heroTitle} fade-up fade-up-2`}>
             Her Sabah<br />
-            <em className={styles.heroTitleEm}>07:30&apos;da</em>{' '}
+            <em className={styles.heroTitleEm}>06:30&apos;da</em>{' '}
             <span className={styles.heroTitleLight}>Hazır.</span>
           </h1>
 
@@ -235,7 +235,7 @@ export default function HomePage() {
         <div className={styles.ctaInner}>
           <span className={`tag ${styles.ctaTag}`}>Sizi Bekliyoruz</span>
           <h2 className={styles.ctaTitle}>
-            Sabah <em>07:30&apos;da</em> Bir Bakalım
+            Sabah <em>06:30&apos;da</em> Bir Bakalım
           </h2>
           <p className={styles.ctaDesc}>
             Çark Caddesi&apos;nde, her sabah yerindeyiz.<br />

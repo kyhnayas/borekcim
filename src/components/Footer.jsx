@@ -18,7 +18,7 @@ export default function Footer() {
             />
           </Link>
           <p className={styles.tagline}>
-            Her sabah saat 07:30&apos;da taze poğaça<br />ve börekler sizin için hazır.
+            Her sabah saat 06:30&apos;da taze poğaça<br />ve börekler sizin için hazır.
           </p>
           <a
             href="https://www.instagram.com/sakaryaborekcim/"
@@ -62,7 +62,7 @@ export default function Footer() {
                 <circle cx="12" cy="12" r="10"/>
                 <polyline points="12 6 12 12 16 14"/>
               </svg>
-              Her gün 07:30 – 20:00
+              Her gün 06:30 – 16:00
             </li>
           </ul>
         </div>
